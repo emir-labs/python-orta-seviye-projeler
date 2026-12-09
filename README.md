@@ -2,7 +2,7 @@
 Python ile problem çözme ve algoritma geliştirme yeteneklerimi pekiştirdiğim ara seviye proje arşivi.
 # 🚀 Python'da İkinci Adım: Orta Seviye Mini Projeler
 
-Selamlar! Python öğrenme yolculuğumda temel yapıları (döngüler, koşullar, listeler) geride bırakıp; **modüler fonksiyon mimarisi, hata yönetimi, zaman/matematik kütüphaneleri, sözlükler ve dosya işlemleri** üzerine odaklandığım 5 yeni projeyi bu depoda topluyorum.
+Selamlar! Yapay zeka destekli python öğrenme yolculuğumda temel yapıları (döngüler, koşullar, listeler) geride bırakıp; **modüler fonksiyon mimarisi, hata yönetimi, zaman/matematik kütüphaneleri, sözlükler ve dosya işlemleri** üzerine odaklandığım 5 yeni projeyi bu depoda topluyorum.
 
 ## 📂 Projeler
 
